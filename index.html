@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="us">
+<head>
+	<meta charset="utf-8">
+	<title>Alien Sighting Form</title>
+
+	<link href="jquery-ui.css" rel="stylesheet">
+
+	<script src="external/jquery/jquery.js"></script>
+	<script src="jquery-ui.min.js"></script>
+	<script src="script.js"></script>
+
+	<style>
+	body{
+		font-family: "Trebuchet MS", sans-serif;
+		margin: 50px;
+	}
+	</style>
+</head>
+
+<body>
+
+<h1>Alien Sighting Form</h1>
+
+<!-- DATE -->
+<div>
+  <label>Date of Sighting</label>
+  <input type="text" id="datepicker">
+</div>
+
+<hr>
+
+<!-- ALIEN TYPE -->
+<div>
+  <h3>Alien Type</h3>
+
+  <input type="radio" id="human" name="alien"><label for="human">Human-like</label>
+  <input type="radio" id="worm" name="alien"><label for="worm">Worm-like</label>
+  <input type="radio" id="insect" name="alien"><label for="insect">Insect-like</label>
+  <input type="radio" id="fish" name="alien"><label for="fish">Fish-like</label>
+  <input type="radio" id="bird" name="alien"><label for="bird">Bird-like</label>
+</div>
+
+<hr>
+
+<!-- SLIDERS -->
+<div>
+  <h3>Weight (lbs)</h3>
+  <div id="weightSlider"></div>
+  <span id="weightValue"></span>
+</div>
+
+<div>
+  <h3>Height (ft)</h3>
+  <div id="heightSlider"></div>
+  <span id="heightValue"></span>
+</div>
+
+<hr>
+
+<!-- SPINNERS -->
+<div>
+  Eyes: <input id="eyes"><br><br>
+  Arms: <input id="arms"><br><br>
+  Legs: <input id="legs">
+</div>
+
+<hr>
+
+<!-- COLOR -->
+<div>
+  <h3>Alien Color</h3>
+  <div id="colorSlider"></div>
+  <div id="colorSwatch" style="width:100px;height:30px;border:1px solid black;"></div>
+</div>
+
+<hr>
+
+<button id="submitBtn">Submit Sighting</button>
+
+ <!-- UI-dialog -->
+<div id="dialog" title="Thank you!">
+<p style="font-family:roboto">Your sighting has been reported.<br>Keep watching!</p>
+<img src="images/alien2.png" width=50 height=50>
+<div id="results"></div>
+</div>
+
+</body>
+</html>
